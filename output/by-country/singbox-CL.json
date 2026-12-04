@@ -4,26 +4,18 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
-      "server": "38.60.224.173",
-      "server_port": 32153,
-      "uuid": "5cf1f470-3f70-4589-a2a4-4657ea3a1edf",
-      "security": "auto"
-    },
-    {
       "type": "vless",
-      "tag": "🇲🇽 墨西哥 (Mexico) 02 - xiaohe",
-      "server": "40.233.14.223",
-      "server_port": 61263,
-      "uuid": "5445f463-c444-47f7-aeb6-9800b6f89715",
+      "tag": "🇨🇱 智利 (Chile) 01 - xiaohe",
+      "server": "155.181.43.62",
+      "server_port": 60702,
+      "uuid": "4193ba00-4edd-4d44-a36d-def1ef0b5b47",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -37,16 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 02 - xiaohe"
+        "🇨🇱 智利 (Chile) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 02 - xiaohe"
+        "🇨🇱 智利 (Chile) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
