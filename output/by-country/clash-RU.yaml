@@ -5,47 +5,60 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: 222.167.237.236
+  server: 222.167.237.177
   port: 443
   udp: true
   type: vless
-  uuid: 6a5c4777-1341-47ac-acc2-edd4473df18d
+  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
   tls: true
-  servername: tansy-crest.cdn.cachefleet.com
+  servername: myrtle-sound.cdn.cachefleet.com
   skip-cert-verify: false
   client-fingerprint: qq
   network: grpc
   grpc-opts:
-    grpc-service-name: 3fa1cdac1830d911
+    grpc-service-name: 86851c9f1da3ba07
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 103.88.243.142
-  port: 11592
-  udp: true
-  type: hysteria2
-  password: 41edb44c8e
-  sni: 103.88.243.142
-  skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 9a7c6ct.msk5.hopnode.icu
+  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: 45.132.178.181
   port: 443
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-    short-id: 2c88f347d4db6b6c
-  servername: 9a7c6ct.msk5.hopnode.icu
-  client-fingerprint: chrome
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+  servername: user-ru24.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  server: 103.88.243.142
+  port: 11592
+  udp: true
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: false
 - name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  server: 176.109.108.223
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+  servername: user-ru24.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   server: 185.178.208.167
   port: 443
   udp: true
@@ -60,21 +73,36 @@ proxies:
     path: /session-ws
     headers:
       Host: fade.api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
   server: 185.178.208.167
   port: 443
   udp: true
   type: vless
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
+  uuid: 77732a7c-ee0b-0001-ac74-1859ca2bf9ad
   tls: true
-  servername: inetdostup.com
+  servername: bioton-trade.ru
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /api/v2/stream
+    path: /session-ws
     headers:
-      Host: s677777.autokupol.ru
+      Host: fade.api.14887277.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
+  server: 130.49.189.27
+  port: 443
+  udp: true
+  type: vless
+  uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
+  tls: true
+  reality-opts:
+    public-key: Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0
+    short-id: 09487e55
+  servername: dji.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select
@@ -86,6 +114,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -97,5 +127,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
 rules:
 - MATCH,PROXIES
