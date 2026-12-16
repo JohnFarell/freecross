@@ -13,10 +13,6 @@
         "enabled": true,
         "server_name": "myrtle-sound.cdn.cachefleet.com",
         "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -33,77 +29,62 @@
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I="
+      "password": "dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck="
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
-      "server": "80.66.79.158",
+      "server": "nd2.efv.me",
       "server_port": 443,
-      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
+      "uuid": "5b8b7a66-9e15-473b-8c67-ac3fa7191808",
       "tls": {
         "enabled": true,
-        "server_name": "90ac46t.msk1.safetunn.shop",
+        "server_name": "nd2.efv.me",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
-          "short_id": "ec25ece1e3a2ca63"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "media.60d44c201fc77d48.SessionGateway"
       }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
-      "server": "185.178.208.167",
-      "server_port": 443,
-      "uuid": "22d00afb-5cfd-0001-b0f1-f5905bd9b6af",
+      "server": "188.130.139.13",
+      "server_port": 8506,
+      "uuid": "878df5a3-3743-433b-b8cf-8120fc62000b",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "bioton-trade.ru",
-        "insecure": true,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "fade.api.14887277.xyz"
-        }
+        "server_name": "figuno.karzino-connected.com",
+        "insecure": false
       }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 05 - xiaohe",
-      "server": "185.178.208.167",
+      "server": "104.171.135.229",
       "server_port": 443,
-      "uuid": "32e4d838-71fa-0001-93d3-5047c0550eb0",
+      "uuid": "Fluffy_VPN-Oth8rOq3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "bioton-trade.ru",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "absolute-disaster.org",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "fade.api.14887277.xyz"
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0",
+          "short_id": ""
         }
       }
     },

@@ -23,49 +23,42 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
+  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 80.66.79.158
+  server: nd2.efv.me
   port: 443
   udp: true
   type: vless
-  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  uuid: 5b8b7a66-9e15-473b-8c67-ac3fa7191808
   tls: true
-  reality-opts:
-    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
-    short-id: ec25ece1e3a2ca63
-  servername: 90ac46t.msk1.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
-  tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: true
-  client-fingerprint: android
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 32e4d838-71fa-0001-93d3-5047c0550eb0
-  tls: true
-  servername: bioton-trade.ru
+  servername: nd2.efv.me
   skip-cert-verify: false
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
+  network: grpc
+  grpc-opts:
+    grpc-service-name: media.60d44c201fc77d48.SessionGateway
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  server: 188.130.139.13
+  port: 8506
+  udp: true
+  type: vless
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: figuno.karzino-connected.com
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  server: 104.171.135.229
+  port: 443
+  udp: true
+  type: vless
+  uuid: Fluffy_VPN-Oth8rOq3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0
+  servername: absolute-disaster.org
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

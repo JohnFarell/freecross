@@ -6,55 +6,62 @@ log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 - xiaohe
   server: 195.238.126.20
-  port: 9086
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 37Z4TFCYhfxcpc9Q
-- name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
-  server: 195.238.126.20
-  port: 9012
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: xaupMUvhptwxdDUg
-- name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
-  server: 195.238.126.84
-  port: 9039
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: qYEN5HX4JKeVCdEC
-- name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
-  server: 195.238.126.20
-  port: 9001
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: UkXRsXvR6buDMG2Y
-- name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
-  server: 195.238.126.20
-  port: 9008
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: y9VURyNzJWNRYEGQ
-- name: 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
-  server: 195.238.126.20
   port: 9002
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: b8KkNDjEd5QqFyRm
-- name: 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
+- name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
   server: 195.238.126.20
   port: 9011
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: M3t2ZEQcMGRWBjRa
+- name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
+  server: 195.238.126.20
+  port: 9008
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: y9VURyNzJWNRYEGQ
+- name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
+  server: 195.238.126.20
+  port: 9078
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: JCJpbRbQZNw9XFZG
+- name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
+  server: 195.238.126.20
+  port: 9045
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: Lp27rqyJq72bZsqX
+- name: 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
+  server: 195.238.126.84
+  port: 9039
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: qYEN5HX4JKeVCdEC
+- name: 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
+  server: 195.238.126.20
+  port: 9068
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇹 立陶宛 (Lithuania) 08 - xiaohe
-  server: ac41bet.lt1.hopnode.icu
+  server: 195.238.126.20
+  port: 9086
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 37Z4TFCYhfxcpc9Q
+- name: 🇱🇹 立陶宛 (Lithuania) 09 - xiaohe
+  server: 82.24.145.123
   port: 443
   udp: true
   type: vless
@@ -64,9 +71,22 @@ proxies:
     public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI
     short-id: 392a64e80208ccbf
   servername: ac41bet.lt1.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇱🇹 立陶宛 (Lithuania) 09 - xiaohe
-  server: bdc5a0t.lt4.h1clayd.click
+  client-fingerprint: ''
+- name: 🇱🇹 立陶宛 (Lithuania) 10 - xiaohe
+  server: 13.143.184.179
+  port: 443
+  udp: true
+  type: vless
+  uuid: 08af031d-a1a8-4e1c-be3b-f99c89d428b3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw
+    short-id: c1f4f0440051d708
+  servername: assets-sh-8.worlds-aii-agents.com
+  client-fingerprint: randomized
+- name: 🇱🇹 立陶宛 (Lithuania) 11 - xiaohe
+  server: 45.15.179.54
   port: 443
   udp: true
   type: vless
@@ -91,6 +111,8 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 08 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 09 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 10 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -105,5 +127,7 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 08 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 09 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 10 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 11 - xiaohe
 rules:
 - MATCH,PROXIES
