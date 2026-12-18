@@ -5,39 +5,22 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 188.114.99.137
-  port: 8443
+  server: cloudflare.dev
+  port: 443
   udp: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
   tls: true
-  servername: v2ray1.dozapp.xyz
+  servername: xtdp.akaram-5624-cba.workers.dev
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /syncfp=chrome
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: xtdp.akaram-5624-cba.workers.dev
 - name: 🌐 其他地区 (Other) 02 - xiaohe
-  server: 188.114.99.137
-  port: 8443
-  udp: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 03 - xiaohe
-  server: cf.877771.xyz
+  server: 104.17.136.198
   port: 443
   udp: true
   type: vmess
@@ -47,6 +30,19 @@ proxies:
   tls: true
   servername: vmess.lbw666.dpdns.org
   skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 03 - xiaohe
+  server: 104.18.37.116
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   network: ws
   ws-opts:
     path: /ws
