@@ -4,23 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇨🇳 CN 01 - xiaohe",
-      "server": "172.66.44.42",
-      "server_port": 443,
-      "uuid": "d394eddd-cbc3-4576-8f75-b40bde92d08e",
-      "tls": {
-        "enabled": true,
-        "server_name": "guduz-tmvr.fggf2026.workers.dev",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/DEVCOP/b40bde92d08e/loc-0?ed=2048",
-        "headers": {
-          "Host": "guduz-tmvr.fggf2026.workers.dev"
-        }
-      }
+      "server": "18.166.30.209",
+      "server_port": 21021,
+      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
+      "security": "auto"
     },
     {
       "type": "selector",
