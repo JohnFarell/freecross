@@ -4,27 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
+      "type": "vmess",
       "tag": "🇨🇳 CN 01 - xiaohe",
-      "server": "172.67.128.53",
-      "server_port": 2087,
-      "password": "c08498df-c401-4371-b517-159ccd497137",
-      "tls": {
-        "enabled": true,
-        "server_name": "vota-hp92.kabe-j644wz.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/DEVCOP/159ccd497137/loc-0?ed=2048",
-        "headers": {
-          "Host": "vota-hp92.kabe-j644wz.workers.dev"
-        }
-      }
+      "server": "dog-hk.kunlun01dns.com",
+      "server_port": 21019,
+      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
+      "security": "auto"
     },
     {
       "type": "selector",
