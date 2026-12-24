@@ -16,7 +16,7 @@ proxies:
     public-key: 8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw
     short-id: 68fe8b46be07cec2
   servername: www.bing.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
