@@ -23,8 +23,15 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ''
+  client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   server: 136.176.124.8
   port: 1270
   udp: true
@@ -35,13 +42,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 - name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   server: 84.75.64.108
   port: 443
@@ -56,6 +56,29 @@ proxies:
   servername: bcd707t.es21.hopnode.icu
   client-fingerprint: ''
 - name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  server: 62.113.98.113
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 7140910a-214d-4381-a258-6cee91703f7d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: e3bf4e19.barboskin.shop
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  server: russia-tcp.h1.vpnprime.ru
+  port: 443
+  udp: true
+  type: vless
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  tls: true
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+  servername: 90ac46t.msk1.safetunn.shop
+  client-fingerprint: edge
+- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -70,19 +93,7 @@ proxies:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
-  server: russia-tcp.h1.vpnprime.ru
-  port: 443
-  udp: true
-  type: vless
-  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
-  tls: true
-  reality-opts:
-    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
-    short-id: ec25ece1e3a2ca63
-  servername: 90ac46t.msk1.safetunn.shop
-  client-fingerprint: edge
-- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
+- name: 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
   server: 95.129.236.176
   port: 443
   udp: true
@@ -97,18 +108,19 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
-  server: 95.81.123.150
-  port: 8443
+- name: 🇷🇺 俄罗斯 (Russia) 10 - xiaohe
+  server: 185.223.57.104
+  port: 443
   udp: true
   type: vless
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-    short-id: 11fabcaec9235f38
-  servername: make-academy.ru
-  client-fingerprint: firefox
+    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+    short-id: 2c88f347d4db6b6c
+  servername: 9a7c6ct.msk5.hopnode.icu
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -123,6 +135,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -137,5 +150,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 10 - xiaohe
 rules:
 - MATCH,PROXIES

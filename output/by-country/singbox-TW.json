@@ -4,12 +4,17 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇹🇼 中国台湾 (Taiwan) 01 - xiaohe",
-      "server": "136.176.200.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "151.242.189.2",
+      "server_port": 8443,
+      "uuid": "e99235e6-0ee7-4594-a773-f81babf69c23",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "vps.gwaa.cc",
+        "insecure": true
+      }
     },
     {
       "type": "vmess",
@@ -38,8 +43,16 @@
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇹🇼 中国台湾 (Taiwan) 04 - xiaohe",
+      "server": "136.176.200.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - xiaohe",
       "server": "35.236.181.93",
       "server_port": 443,
       "uuid": "e3c64d9b-ae65-4c95-b262-0821b77d0b69",
@@ -56,19 +69,6 @@
           "public_key": "uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U",
           "short_id": "af7c64"
         }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - xiaohe",
-      "server": "151.242.189.2",
-      "server_port": 8443,
-      "uuid": "e99235e6-0ee7-4594-a773-f81babf69c23",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "vps.gwaa.cc",
-        "insecure": true
       }
     },
     {

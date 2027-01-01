@@ -5,12 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
-  server: 136.176.200.18
-  port: 19999
+  server: 151.242.189.2
+  port: 8443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: e99235e6-0ee7-4594-a773-f81babf69c23
+  flow: xtls-rprx-vision
+  tls: true
+  servername: vps.gwaa.cc
+  skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
   server: 136.176.200.17
   port: 1270
@@ -34,6 +37,13 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
+  server: 136.176.200.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
   server: 35.236.181.93
   port: 443
   udp: true
@@ -46,16 +56,6 @@ proxies:
     short-id: af7c64
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
-  server: 151.242.189.2
-  port: 8443
-  udp: true
-  type: vless
-  uuid: e99235e6-0ee7-4594-a773-f81babf69c23
-  flow: xtls-rprx-vision
-  tls: true
-  servername: vps.gwaa.cc
-  skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 06 - xiaohe
   server: 130.94.36.68
   port: 443
